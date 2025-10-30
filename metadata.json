@@ -1,0 +1,7 @@
+{
+  "name": "Voice Command AI Agent",
+  "description": "An AI agent system that can understand voice commands to simulate controlling a computer, such as opening applications and performing web searches.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
